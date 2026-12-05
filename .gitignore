@@ -1,0 +1,5 @@
+.vscode
+input
+*.exe
+*.lib
+*.pdb
