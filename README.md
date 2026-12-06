@@ -25,7 +25,7 @@ input/
         day02.txt
 ```
 
-After compilation simply run `aoc` (or `aoc.exe` on Windows)
+After compilation simply run `pony-aoc` (or `pony-aoc.exe` on Windows).
 
 # Requirements
 
