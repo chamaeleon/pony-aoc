@@ -9,6 +9,7 @@ actor Main
         _env = env
         let days = [
             y2026.Day01(this, env); y2026.Day02(this, env)
+            y2026.Day03(this, env)
         ]
 
         for day in days.values() do
